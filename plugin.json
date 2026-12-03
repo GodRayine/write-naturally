@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "write-naturally",
+  "version": "1.0.0",
+  "description": "Write and edit Russian text with concrete wording, useful structure, and verified claims.",
+  "author": {"name": "Gordry"},
+  "homepage": "https://github.com/GodRayine/write-naturally",
+  "repository": "https://github.com/GodRayine/write-naturally",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "russian", "plain-language"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Write Naturally",
+        "shortDescription": "Clear Russian writing",
+        "longDescription": "Write and edit Russian text using concrete explanations and useful structure. Remove empty generalizations, inflated claims, repetitive summaries, and formulaic rhetoric while preserving facts, quotations, code, and the user's requested tone. This plugin provides instructions only; it has no external service or data collection endpoint. It does not detect AI authorship or promise detector evasion.",
+        "developerName": "Gordry",
+        "category": "Productivity",
+        "capabilities": ["Edit Russian text", "Write clear explanations"],
+        "websiteURL": "https://github.com/GodRayine/write-naturally",
+        "supportURL": "https://github.com/GodRayine/write-naturally/issues",
+        "defaultPrompt": ["Перепиши текст ясно и конкретно, сохрани факты и смысл.", "Объясни решение без воды и шаблонных оборотов."]
+      }
+    }
+  }
+}
